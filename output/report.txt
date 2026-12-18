@@ -1,0 +1,8 @@
+LANTERN TIDES — deterministic build report
+Rules and turn-order assertions: 39 passed; 240 deterministic AI-vs-AI games replay-verified
+Outcomes (seat 1): 124 wins, 105 losses, 11 ties
+Draft assertions: 3 difficulties × 7 cards per player × 14 picks; first pick alternates each night
+Scoring assertions: beacon pair, tide run, suit majority, firefly, storm, lighthouse passed
+Seeded deck and RNG assertions: passed
+Screenshots: 4 nonblank JPEG scene images verified below 262144 bytes each
+Result: PASS
