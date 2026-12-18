@@ -1,6 +1,6 @@
 # LANTERN TIDES
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-card%20game-blue)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000) [![rank](https://make.fun/badge/best-card-game-20261218-0000/adrin2363-cpu/lantern-tides-card-game/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000) [![reward](https://make.fun/badge/best-card-game-20261218-0000/adrin2363-cpu/lantern-tides-card-game/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 A moonlit harbor drafting duel. Across seven nights, you and the Keeper take turns choosing from four drifting cards. First pick alternates each night: you lead on odd nights and the Keeper leads on even nights. Build lantern pairs, a tide run, suit majorities, and wild fireflies. Storms hurt unless your boat holds a lighthouse. The live scoring chart explains every point.
 
